@@ -1,0 +1,71 @@
+# ============================================================
+# Keil MDK-ARM (uVision) derleme ciktilari ve gecici dosyalar
+# ============================================================
+MDK-ARM/HB100_RadarProject/
+MDK-ARM/Listings/
+MDK-ARM/Objects/
+MDK-ARM/DebugConfig/
+MDK-ARM/JLinkLog.txt
+JLinkSettings.ini
+EventRecorderStub.scvd
+
+*.axf
+*.bin
+*.elf
+*.hex
+*.map
+*.htm
+*.lnp
+*.dep
+*.sct
+*.lst
+*.crf
+*.o
+*.obj
+*.d
+*.iex
+*.plg
+*.tra
+*.fed
+*.m51
+*.sbr
+*.__i
+*.build_log.htm
+
+# Kullaniciya ozel IDE / oturum dosyalari
+*.uvguix.*
+*.uvgui.*
+*.uvoptx
+*.uvopt
+*.bak
+
+# ============================================================
+# Kullanilmayan agir CMSIS klasorleri (projede derlenmiyor)
+# ============================================================
+Drivers/CMSIS/Core/
+Drivers/CMSIS/Core_A/
+Drivers/CMSIS/DSP/
+Drivers/CMSIS/Lib/
+Drivers/CMSIS/NN/
+Drivers/CMSIS/RTOS/
+Drivers/CMSIS/RTOS2/
+Drivers/CMSIS/docs/
+
+# ============================================================
+# STM32CubeMX gecici dosyalari
+# ============================================================
+mx.scratch
+Backup/
+*.launch
+
+# ============================================================
+# Editor ve isletim sistemi dosyalari
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
